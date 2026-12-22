@@ -1,0 +1,14 @@
+# Ignore everything by default
+*
+
+# Allow directories
+!*/
+
+# Allow Terraform configuration files
+!*.tf
+
+# Allow .gitignore
+!.gitignore
+
+# Hide Terraform downloaded files and modules
+**/.terraform/
