@@ -1,14 +1,39 @@
+
 # Ignore everything by default
 *
 
 # Allow directories
 !*/
 
-# Allow Terraform configuration files
-!*.tf
+# Allow Terraform files
+!**/*.tf
 
-# Allow .gitignore
+# Allow notes
+!Complete_notes/
+!Complete_notes/Notes
+
+# Allow Git configuration
 !.gitignore
 
-# Hide Terraform downloaded files and modules
+# Ignore Terraform directories
 **/.terraform/
+
+# Ignore Terraform state files
+**/*.tfstate
+**/*.tfstate.*
+
+# Ignore Terraform lock files
+**/.terraform.lock.hcl
+
+# Ignore variable files containing sensitive information
+**/*.tfvars
+**/*.tfvars.json
+
+# Ignore macOS files
+.DS_Store
+**/.DS_Store
+
+# Ignore documents
+*.doc
+*.docx
+*.pdf
